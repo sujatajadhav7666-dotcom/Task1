@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>CampusConnect</title><link rel="stylesheet" href="style.css">
+</head><body>
+<header>
+<div class="logo"><span>C</span><div>CampusConnect<small>Your Opportunity Hub</small></div></div>
+<button class="post">↗ LinkedIn Post</button><button class="post" id="darkBtn">🌙 Dark</button>
+</header>
+  <section class="hero">
+<h2>Find Your Perfect Internship</h2>
+  </section>
+<div class="layout">
+<aside>
+<h3>🔍 Filters <button id="clear">× Clear</button></h3>
+<h4>Type</h4>
+<label><input type="checkbox" class="type" value="Internship"> Internships</label>
+<label><input type="checkbox" class="type" value="Hackathon"> Hackathons</label>
+<label><input type="checkbox" class="type" value="Job"> Jobs</label>
+<h4>Location</h4>
+<label><input type="checkbox" class="loc" value="Remote"> Remote</label>
+<label><input type="checkbox" class="loc" value="On-site"> On-site</label>
+<label><input type="checkbox" class="loc" value="Hybrid"> Hybrid</label>
+<h4>Stipend Range: ₹0K - ₹100K</h4>
+<input type="range" min="0" max="100" value="100" class="range">
+<h4>Domain / Skills</h4>
+<div id="skills"></div>
+</aside>
+<main>
+  <h2>Available Internships</h2>
+<p>Explore the latest internship opportunities.</p>
+<input id="search" type="search" placeholder="⌕ Search internship, companies, skills..." aria-label="Search">
+<p id="count"></p>
+<div id="cards" class="cards"></div>
+<p id="empty" hidden>
+</main>
+</div>
+<script src="script.js"></script>
+</body></html>
