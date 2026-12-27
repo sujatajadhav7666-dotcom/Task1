@@ -1,0 +1,103 @@
+*{margin:0;padding:0;box-sizing:border-box;font-family:Arial,sans-serif}
+body{background:#f7f7fb;color:#111}
+header{background:#fff;display:flex;justify-content:space-between;align-items:center;padding:12px 20px;border-bottom:1px solid #e5e5ef;position:sticky;top:0}
+.logo{display:flex;gap:10px;align-items:center;font-weight:bold}
+.logo span{background:#7c3aed;color:#fff;width:34px;height:34px;display:grid;place-items:center;border-radius:8px}
+.logo small{display:block;color:#888;font-weight:normal;font-size:11px}
+.post{background:#fff;border:1px solid #ddd;padding:8px 14px;border-radius:7px}
+.layout{display:grid;grid-template-columns:240px 1fr;gap:18px;padding:18px;max-width:1400px;margin:auto}
+aside{background:#fff;border:1px solid #e5e5ef;border-radius:10px;padding:18px;height:fit-content}
+aside h3{display:flex;justify-content:space-between;font-size:16px}
+#clear{border:none;background:none;color:#777;cursor:pointer}
+aside h4{margin:20px 0 10px;font-size:14px}
+aside label{display:block;font-size:13px;margin:8px 0}
+.range{width:100%;accent-color:#7c3aed}
+#skills button{border:1px solid #ddd;background:#fff;border-radius:20px;padding:6px 11px;margin:3px;cursor:pointer;font-size:12px}
+#skills button.on{background:#7c3aed;color:#fff}
+#search{width:100%;padding:13px;border:1px solid #ddd;border-radius:8px;background:#fff}
+#count{font-size:13px;color:#666;margin:12px 2px}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.card{background:#fff;border:1px solid #e5e5ef;border-radius:10px;padding:18px;display:flex;flex-direction:column}
+.top{display:flex;justify-content:space-between;gap:8px}
+.card h3{font-size:17px;line-height:1.3}
+.badge{height:fit-content;font-size:11px;padding:4px 8px;border-radius:20px;background:#e0f2fe;color:#0369a1;white-space:nowrap}
+.badge.Hackathon{background:#f3e8ff;color:#7c3aed}
+.company{color:#666;font-size:13px;margin:5px 0 10px}
+.pills span{font-size:11px;padding:4px 8px;border-radius:20px;background:#dcfce7;color:#15803d;margin-right:5px}
+.pills span:last-child{background:#f3e8ff;color:#7c3aed}
+.desc{font-size:13px;color:#555;line-height:1.5;margin:12px 0}
+.skills span{display:inline-block;background:#f1f1f5;font-size:11px;padding:4px 7px;border-radius:5px;margin:2px}
+.meta{font-size:12px;color:#666;margin:12px 0;line-height:1.8}
+.bottom{margin-top:auto;border-top:1px solid #eee;padding-top:12px;display:flex;justify-content:space-between;align-items:center;font-size:11px;color:#888}
+.apply{background:#7c3aed;color:#fff;border:none;padding:9px 14px;border-radius:7px;font-weight:bold;cursor:pointer}
+#empty{text-align:center;padding:40px}
+@media(max-width:1000px){.cards{grid-template-columns:1fr 1fr}}
+@media(max-width:700px){
+.layout{grid-template-columns:1fr}
+.cards{grid-template-columns:1fr}
+.post{display:none}
+}
+.logo span,.apply{background:linear-gradient(135deg,#7c3aed,#db2777)!important}
+.card{transition:.3s}
+.card:hover{transform:translateY(-6px);box-shadow:0 12px 25px rgba(124,58,237,.25);border-color:#c4b5fd}
+.apply:hover{transform:scale(1.05)}
+body.dark{background:#0f0f1a;color:#fff}
+body.dark header,body.dark aside,body.dark .card{background:#1a1a2e;color:#fff;border-color:#333}
+body.dark .company,body.dark .desc,body.dark .meta,body.dark #count{color:#bbb}
+body.dark #search{background:#1a1a2e;color:#fff;border-color:#444}
+body.dark .skills span{background:#2a2a44;color:#ddd}
+body.dark .post{background:#2a2a44;color:#fff;border-color:#444}
+/* Mast Heading */
+header{box-shadow:0 4px 20px rgba(124,58,237,.15);padding:14px 22px}
+.logo{font-size:26px;letter-spacing:.5px}
+.logo span{
+  width:44px;height:44px;font-size:24px;border-radius:12px;
+  background:linear-gradient(135deg,#7c3aed,#db2777);
+  box-shadow:0 6px 15px rgba(124,58,237,.4);
+}
+.logo div{
+  background:linear-gradient(90deg,#7c3aed,#db2777);
+  -webkit-background-clip:text;
+  background-clip:text;
+  color:transparent;
+}
+.logo small{
+  color:#888;
+  -webkit-text-fill-color:#888;
+  letter-spacing:2px;
+  text-transform:uppercase;
+  font-size:10px;
+  margin-top:2px;
+}
+.filters h3:first-of-type,aside h3:first-of-type{
+  background:transparent;
+  color:#000;
+  font-weight:800;
+  font-size:20px;
+  border:none;
+  padding:8px 2px;
+}
+.filters h4,aside h4,
+.filters h5,aside h5{
+  color:#1d4ed8;
+  background:#eff6ff;
+  border-left:4px solid #3b82f6;
+}
+.filters h4,aside h4,
+.filters h5,aside h5{
+  border-left:none;
+  padding:8px 12px;
+  border-radius:8px;
+}
+.hero{
+  background:linear-gradient(#1e40af,#2563eb);
+  color:white;
+  text-align:center;
+  padding:40px 20px;
+  font-family:Arial;
+}
+.hero h2{
+  font-size:38px;
+  line-height:1.3;
+  margin:0;
+}
