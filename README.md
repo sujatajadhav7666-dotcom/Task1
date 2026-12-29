@@ -14,4 +14,4 @@ A responsive internship board website for students to search and filter internsh
 - HTML
 - CSS
 - JavaScript
-https://sujatajadhav7666-dotcom.github.io/Task1/
+live demo:https://sujatajadhav7666-dotcom.github.io/Task1/
